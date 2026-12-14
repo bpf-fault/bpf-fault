@@ -28,3 +28,6 @@
 [submodule "openjdk"]
 	path = openjdk
 	url = https://github.com/mmtk/openjdk.git
+[submodule "redis"]
+	path = redis
+	url = https://github.com/bpf-fault/redis.git
